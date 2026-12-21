@@ -1,8 +1,8 @@
 {
   "applicationId": "com.churchrecorder.home",
-  "versionCode": 6,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.6.apk",
-  "sha256": "311bb87fb76174c0bf855cdee10acd3583b40e0567758ef8606e9aa20799fb0a",
-  "notes": "Adds automatic update checks and Wi-Fi downloads for Church Recorder Home."
+  "versionCode": 7,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.7.apk",
+  "sha256": "cbe315d10434f187d5ed5fbb7b7a0efbf704b51b67e7204fe7a73502d0d2d361",
+  "notes": "Open Service Notes directly from a recording. Search Pi recordings by church or date, and read saved reports in the redesigned Notes screen."
 }
