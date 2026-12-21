@@ -1,8 +1,8 @@
 {
   "applicationId": "com.churchrecorder.home",
-  "versionCode": 7,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.7.apk",
-  "sha256": "cbe315d10434f187d5ed5fbb7b7a0efbf704b51b67e7204fe7a73502d0d2d361",
-  "notes": "Open Service Notes directly from a recording. Search Pi recordings by church or date, and read saved reports in the redesigned Notes screen."
+  "versionCode": 8,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.8.apk",
+  "sha256": "fbeaddf99fb7c6c48202778ed32f7af4aa0df11bdabba4736c8380f0072372b1",
+  "notes": "Recording notes now has one action to save the MP3, copy the request and open ChatGPT. Paste or import the report from the same screen."
 }
