@@ -1,8 +1,8 @@
 {
   "applicationId": "com.churchrecorder.home",
-  "versionCode": 9,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.9.apk",
-  "sha256": "7fb4c1ea32da8a44a34f3972f31ef43526e0d0fc368ed0bad5be58983e97cc5a",
-  "notes": "Removes Service Notes. Adds Compact, Comfortable, and Large controls phone layouts plus an optional pinned header."
+  "versionCode": 10,
+  "versionName": "2.0",
+  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-2.0.apk",
+  "sha256": "20ee8e12119fdbf1a78cb02a2ec1909fb19c2d64864792ed4c120a31806fe2bb",
+  "notes": "Refines all four tabs with compact church controls, connection and queue indicators, recording filters and a docked player, editable clip order, and a live phone appearance preview."
 }
