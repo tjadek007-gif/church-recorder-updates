@@ -1,0 +1,8 @@
+{
+  "applicationId": "com.churchrecorder.home",
+  "versionCode": 6,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.6.apk",
+  "sha256": "311bb87fb76174c0bf855cdee10acd3583b40e0567758ef8606e9aa20799fb0a",
+  "notes": "Adds automatic update checks and Wi-Fi downloads for Church Recorder Home."
+}
