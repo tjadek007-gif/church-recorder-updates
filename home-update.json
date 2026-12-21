@@ -1,8 +1,8 @@
 {
   "applicationId": "com.churchrecorder.home",
-  "versionCode": 8,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.8.apk",
-  "sha256": "fbeaddf99fb7c6c48202778ed32f7af4aa0df11bdabba4736c8380f0072372b1",
-  "notes": "Recording notes now has one action to save the MP3, copy the request and open ChatGPT. Paste or import the report from the same screen."
+  "versionCode": 9,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/tjadek007-gif/church-recorder-updates/main/home/Church-Recorder-Home-1.9.apk",
+  "sha256": "7fb4c1ea32da8a44a34f3972f31ef43526e0d0fc368ed0bad5be58983e97cc5a",
+  "notes": "Removes Service Notes. Adds Compact, Comfortable, and Large controls phone layouts plus an optional pinned header."
 }
